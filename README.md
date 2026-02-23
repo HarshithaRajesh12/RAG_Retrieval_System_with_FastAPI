@@ -28,15 +28,17 @@ This is the **retriever component** of a RAG architecture.
 ---
 
 ## Architecture Flow
+```
 User Query
-↓
+   ↓
 SentenceTransformer Embedding
-↓
+   ↓
 Vector Similarity Search (PyTorch)
-↓
+   ↓
 Top-K Selection
-↓
+   ↓
 Return Relevant Text Chunks
+```
 
 ---
 
